@@ -2,7 +2,7 @@ import requests
 import time
 
 # 외부 연결 api
-API_URL = 'https://vlrgg-api-psi.vercel.app/'
+API_URL = '사용할 api url'
 
 # return dict에 대해 미리 만들어둔 템플릿
 template = {
