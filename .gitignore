@@ -1,0 +1,12 @@
+.botvenv
+.vscode
+security.json
+/logs
+.logs
+.DS_Store
+._.DS_Store
+**/.DS_Store
+**/._.DS_Store
+test.py
+test2.py
+/modules/__pycache__
