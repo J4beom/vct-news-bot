@@ -18,17 +18,6 @@
 ---
 ## 🎨 시스템 아키텍처 및 데이터 흐름
 ``` Plaintext
-[API / Web Source] ──(비동기 요청)──> [modules/api.py] 
-                                             │ (Data Parsing & 인덱스 방어)
-                                             ▼
-[main.py (Tasks Loop)] <──(데이터 반환)── [match_result()]
-        │
-        ├─> [match.py] ──> Playwright 가상 브라우저 구동 ──> 스크린샷 캡처
-        │                                                     │
-        └─> [Discord API] <─── (Embed + 이미지 버퍼 전송) ────────┘
-```
-
-``` Plaintext
 [ VLR.gg (원본 소스) ]
           │
           │ (실시간 크롤링 및 JSON 가공)
