@@ -1,8 +1,12 @@
 import requests
 import time
+import json
+
+with open('security.json') as f:
+    data = json.load(f)
 
 # 외부 연결 api
-API_URL = '사용할 api url'
+API_URL = data['apiUrl']
 
 # return dict에 대해 미리 만들어둔 템플릿
 template = {
